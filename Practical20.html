@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333333;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #222222;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            main {
+                width: 94%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Our College</h1>
+        <p>Learn, Grow and Succeed</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="home">
+
+        <section class="card" id="about">
+            <h2>About Us</h2>
+            <p>Our college provides quality education and practical learning.</p>
+        </section>
+
+        <section class="card" id="courses">
+            <h2>Our Courses</h2>
+            <ul>
+                <li>Computer Science Engineering</li>
+                <li>Mechanical Engineering</li>
+                <li>Electrical Engineering</li>
+            </ul>
+            <button type="button"
+                onclick="showMessage()">Learn More</button>
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="card" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@example.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Our College. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "Thank you for your interest in our courses!";
+        }
+    </script>
+
+</body>
+</html>

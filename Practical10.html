@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Accessible Student Portal</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        header,
+        footer {
+            background-color: #173b70;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            padding: 15px;
+            background-color: #e8eef7;
+        }
+
+        nav a {
+            margin-right: 15px;
+            color: #173b70;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            max-width: 450px;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #173b70;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        a:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        button:focus-visible {
+            outline: 3px solid #b45309;
+            outline-offset: 3px;
+        }
+
+        .required-note {
+            font-size: 0.9rem;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Accessible Student Portal</h1>
+        <p>Academic information and student services</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+
+            <h2>About the Portal</h2>
+
+            <p>
+                This portal provides students with
+                academic information and useful resources.
+            </p>
+
+            <img
+                src="college.jpg"
+                alt="College campus building"
+                width="300"
+            >
+
+        </section>
+
+        <section id="services">
+
+            <h2>Student Services</h2>
+
+            <ul>
+                <li>Course information</li>
+                <li>Examination schedules</li>
+                <li>Academic announcements</li>
+                <li>Student support</li>
+            </ul>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Contact Form</h2>
+
+            <p class="required-note">
+                Fields marked as required must be completed.
+            </p>
+
+            <form id="contactForm">
+
+                <label for="fullName">
+                    Full Name (required):
+                </label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="email">
+                    Email Address (required):
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="message">
+                    Your Message (required):
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+            <p id="status" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Accessible Student Portal</p>
+    </footer>
+
+    <script>
+
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                document.getElementById("status").textContent =
+                    "Thank you! Your form was completed successfully.";
+
+                this.reset();
+
+            });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+        }
+
+        header {
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        nav {
+            background: #222;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        main {
+            max-width: 1000px;
+            width: 90%;
+            margin: 25px auto;
+        }
+
+        .event-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px #ccc;
+        }
+
+        .event-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+
+        video {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 15px auto;
+        }
+
+        footer {
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            main {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Annual College Fest 2026</h1>
+        <p>Celebrating Creativity, Innovation and Talent</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#events">Activities</a>
+        <a href="#media">Media</a>
+    </nav>
+
+    <main>
+        <section class="event-card" id="about">
+            <h2>About the Event</h2>
+            <p>Join us for our annual college fest featuring cultural
+               performances, technical competitions and creative activities.</p>
+        </section>
+
+        <section class="event-card" id="events">
+            <h2>Event Highlights</h2>
+            <ul>
+                <li>Dance and Music Competitions</li>
+                <li>Web Development Contest</li>
+                <li>Art and Photography Exhibition</li>
+                <li>Technical Quiz</li>
+            </ul>
+        </section>
+
+        <section class="event-card" id="media">
+            <h2>Event Gallery</h2>
+
+            <img
+                class="event-image"
+                src="event.jpg"
+                alt="Students participating in a college event"
+                width="700"
+                height="400"
+                loading="lazy">
+
+            <h3>Event Video</h3>
+            <video controls preload="metadata">
+                <source src="event.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Annual College Fest</p>
+    </footer>
+
+</body>
+</html>

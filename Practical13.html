@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222222;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            width: 250px;
+            height: 280px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid #cccccc;
+            border-radius: 10px;
+            background-color: white;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: navy;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Laptop</h2>
+            <p>High-performance laptop for students.</p>
+            <p class="price">₹45,000</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <h2>Headphones</h2>
+            <p>Comfortable headphones with clear sound.</p>
+            <p class="price">₹1,500</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <h2>Smart Watch</h2>
+            <p>A useful watch for everyday activities.</p>
+            <p class="price">₹2,500</p>
+            <button>View Details</button>
+        </div>
+    </div>
+
+</body>
+</html>

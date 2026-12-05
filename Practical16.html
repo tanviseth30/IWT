@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Classes and Pseudo-Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        /* Pseudo-class */
+        a:hover {
+            color: red;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+
+        /* Pseudo-class */
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-element */
+        p::first-letter {
+            font-size: 28px;
+            color: crimson;
+        }
+
+        .note::before {
+            content: "Note: ";
+            font-weight: bold;
+            color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to CSS</h1>
+
+    <p>CSS makes webpages attractive and interactive.</p>
+
+    <p class="note">Pseudo-elements add decorative content.</p>
+
+    <h2>Our Features</h2>
+    <ul>
+        <li>Easy to Learn</li>
+        <li>Responsive Design</li>
+        <li>Modern Styling</li>
+    </ul>
+
+    <a href="https://www.example.com">Visit Example Website</a>
+    <br><br>
+
+    <button>Click Me</button>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 20px;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            width: 60%;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Specificity Demonstration */
+        p {
+            color: green;
+        }
+
+        .highlight {
+            color: orange;
+        }
+
+        #special {
+            color: red;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="student-name">Student Profile</h1>
+
+        <h2>Personal Information</h2>
+
+        <p><strong>Name:</strong> Tanvi</p>
+        <p><strong>Course:</strong> B.Tech Computer Science</p>
+        <p><strong>Semester:</strong> First Semester</p>
+
+        <h2>Contact Information</h2>
+
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email">
+            <br><br>
+
+            <button type="button" onclick="showMessage()">
+                View Profile
+            </button>
+        </form>
+
+        <h2>CSS Specificity Example</h2>
+
+        <p>This paragraph uses the element selector.</p>
+
+        <p class="highlight">
+            This paragraph uses the class selector.
+        </p>
+
+        <p id="special" class="highlight">
+            This paragraph uses the ID selector and appears red.
+        </p>
+
+        <p>
+            This paragraph inherits the font family from the body.
+        </p>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "Student profile displayed successfully!";
+        }
+    </script>
+
+</body>
